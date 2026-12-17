@@ -33,4 +33,4 @@ npm run dev
 
 ## About
 
-Built while learning to ship software with AI-assisted tools. Open to AI/ML internship and entry-level opportunities. GitHub: [mohtashimshahid](https://github.com/mohtashimshahid)
+Built while learning to ship software with AI-assisted tools. Open to AI/ML internship and entry-level opportunities. GitHub: [mohtashimshahid](https://github.com/mohtashimshahid) · LinkedIn: [mohtashim-shahid](https://www.linkedin.com/in/mohtashim-shahid)
